@@ -1,0 +1,29 @@
+services:
+  dosbox-x:
+    image: dgcosenza/dosbox-x:latest
+    container_name: dosbox-x
+    restart: unless-stopped
+    shm_size: "1gb"
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:3001:3001"
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "Etc/UTC"
+      TITLE: "DOSBox-X"
+      CUSTOM_USER: "admin"
+      PASSWORD_FILE: "/run/secrets/dosbox_x_password"
+    secrets:
+      - dosbox_x_password
+    volumes:
+      - dosbox_x_config:/config
+      - dosbox_x_dos:/dos
+secrets:
+  dosbox_x_password:
+    file: ./secrets/dosbox_x_password.txt
+volumes:
+  dosbox_x_config:
+  dosbox_x_dos:
