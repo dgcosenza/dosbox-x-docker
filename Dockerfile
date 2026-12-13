@@ -85,7 +85,7 @@ RUN set -eux; \
     if ldd /usr/bin/dosbox-x | grep 'not found'; then exit 1; fi; \
     VER_OUT="$(/usr/bin/dosbox-x -version 2>&1 || true)"; \
     echo "$VER_OUT"; \
-    grep -q "DOSBox-X version" <<< "$VER_OUT"
+    case "$VER_OUT" in *"DOSBox-X version"*) ;; *) exit 1 ;; esac
 
 # ---- Final stage: flattened rootfs (zero base-upgrade waste in Dive) ----
 FROM scratch AS runtime
