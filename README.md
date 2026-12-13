@@ -1,39 +1,39 @@
 # DOSBox-X — Hardened Debian 13 (trixie-slim) Container Image
 
-[![Daily CI](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/daily.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/daily.yml)
-[![OpenSSF Scorecard Workflow](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/scorecard.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/scorecard.yml)
-[![Gitleaks Secret Scan](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/gitleaks.yml)
-[![Public Content Check](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/public-check.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/public-check.yml)
-[![Static Security](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/static-security.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/static-security.yml)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dgcosenza/dosbox-x-x-docker/badge)](https://scorecard.dev/viewer/?uri=github.com/dgcosenza/dosbox-x-x-docker)
+[![Daily CI](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/daily.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/daily.yml)
+[![OpenSSF Scorecard Workflow](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/scorecard.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/scorecard.yml)
+[![Gitleaks Secret Scan](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/gitleaks.yml)
+[![Public Content Check](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/public-check.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/public-check.yml)
+[![Static Security](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/static-security.yml/badge.svg)](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/static-security.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dgcosenza/dosbox-x-docker/badge)](https://scorecard.dev/viewer/?uri=github.com/dgcosenza/dosbox-x-docker)
 
-[![Trivy + Grype CVEs](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fdosbox-x%2Fcves.json&logo=trivy&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker/security/code-scanning)
-[![Supply Chain: Cosign + SLSA L3 + SBOM](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fdosbox-x%2Fsupply-chain.json)](https://github.com/dgcosenza/dosbox-x-x-docker/attestations)
-[![SBOM: SPDX + CycloneDX](https://img.shields.io/badge/SBOM-SPDX%20%2B%20CycloneDX-0A7BBB?logo=spdx&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker/releases/latest)
-[![Base OS](https://img.shields.io/badge/base-Debian%2013%20(trixie--slim)-A81D33?logo=debian&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker/blob/main/Dockerfile)
-[![Architectures](https://img.shields.io/badge/arch-amd64%20%7C%20arm64-007ec6?logo=linux&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker#supported-architectures)
-[![Healthcheck: CI Verified](https://img.shields.io/badge/healthcheck-CI%20verified-brightgreen?logo=docker&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker#healthcheck)
-[![Renovate Enabled](https://img.shields.io/badge/renovate-enabled-1A1F6C?logo=renovate&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker/blob/main/renovate.json)
-[![Dependabot Enabled](https://img.shields.io/badge/dependabot-enabled-025E8C?logo=dependabot&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker/blob/main/.github/dependabot.yml)
-[![Daily Rebuilds](https://img.shields.io/badge/rebuilds-daily-2088FF?logo=githubactions&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker/actions/workflows/daily.yml)
+[![Trivy + Grype CVEs](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fdosbox-x%2Fcves.json&logo=trivy&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker/security/code-scanning)
+[![Supply Chain: Cosign + SLSA L3 + SBOM](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fdosbox-x%2Fsupply-chain.json)](https://github.com/dgcosenza/dosbox-x-docker/attestations)
+[![SBOM: SPDX + CycloneDX](https://img.shields.io/badge/SBOM-SPDX%20%2B%20CycloneDX-0A7BBB?logo=spdx&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker/releases/latest)
+[![Base OS](https://img.shields.io/badge/base-Debian%2013%20(trixie--slim)-A81D33?logo=debian&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker/blob/main/Dockerfile)
+[![Architectures](https://img.shields.io/badge/arch-amd64%20%7C%20arm64-007ec6?logo=linux&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker#supported-architectures)
+[![Healthcheck: CI Verified](https://img.shields.io/badge/healthcheck-CI%20verified-brightgreen?logo=docker&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker#healthcheck)
+[![Renovate Enabled](https://img.shields.io/badge/renovate-enabled-1A1F6C?logo=renovate&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker/blob/main/renovate.json)
+[![Dependabot Enabled](https://img.shields.io/badge/dependabot-enabled-025E8C?logo=dependabot&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker/blob/main/.github/dependabot.yml)
+[![Daily Rebuilds](https://img.shields.io/badge/rebuilds-daily-2088FF?logo=githubactions&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker/actions/workflows/daily.yml)
 
-[![Latest Release](https://img.shields.io/github/v/release/dgcosenza/dosbox-x-x-docker?label=version&logo=github)](https://github.com/dgcosenza/dosbox-x-x-docker/releases/latest)
-[![Release Date](https://img.shields.io/github/release-date/dgcosenza/dosbox-x-x-docker?label=released&logo=github)](https://github.com/dgcosenza/dosbox-x-x-docker/releases/latest)
-[![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/dosbox-x-x-docker?logo=github)](https://github.com/dgcosenza/dosbox-x-x-docker/commits/main)
+[![Latest Release](https://img.shields.io/github/v/release/dgcosenza/dosbox-x-docker?label=version&logo=github)](https://github.com/dgcosenza/dosbox-x-docker/releases/latest)
+[![Release Date](https://img.shields.io/github/release-date/dgcosenza/dosbox-x-docker?label=released&logo=github)](https://github.com/dgcosenza/dosbox-x-docker/releases/latest)
+[![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/dosbox-x-docker?logo=github)](https://github.com/dgcosenza/dosbox-x-docker/commits/main)
 [![Docker Pulls](https://img.shields.io/docker/pulls/dgcosenza/dosbox-x?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/dosbox-x)
 [![Docker Image Size](https://img.shields.io/docker/image-size/dgcosenza/dosbox-x/latest?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/dosbox-x)
-[![Registries: Docker Hub + GHCR + GitLab](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR%20%2B%20GitLab-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker/pkgs/container/dosbox-x)
-[![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/dosbox-x-x-docker/blob/main/LICENSE)
+[![Registries: Docker Hub + GHCR + GitLab](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR%20%2B%20GitLab-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker/pkgs/container/dosbox-x)
+[![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/dosbox-x-docker/blob/main/LICENSE)
 [![Upstream License](https://img.shields.io/badge/upstream-GPL--2.0--or--later-green?logo=opensourceinitiative&logoColor=white)](https://dosbox-x.com/)
-[![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/dosbox-x-x-docker?logo=github)](https://github.com/dgcosenza/dosbox-x-x-docker/issues)
+[![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/dosbox-x-docker?logo=github)](https://github.com/dgcosenza/dosbox-x-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 
 A hardened multi-arch **DOSBox-X** browser-accessible Web Desktop container built on **Debian 13 (`trixie-slim`)** with TigerVNC, Openbox, SHA-256-verified static noVNC `1.7.0`, and NGINX HTTP/HTTPS reverse proxy. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/dosbox-x`](https://hub.docker.com/r/dgcosenza/dosbox-x)
-- **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/dosbox-x`](https://github.com/dgcosenza/dosbox-x-x-docker/pkgs/container/dosbox-x) (identical signed multi-arch digest)
+- **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/dosbox-x`](https://github.com/dgcosenza/dosbox-x-docker/pkgs/container/dosbox-x) (identical signed multi-arch digest)
 - **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/dosbox-x`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
-- **Source Repository:** [`dgcosenza/dosbox-x-x-docker`](https://github.com/dgcosenza/dosbox-x-x-docker)
+- **Source Repository:** [`dgcosenza/dosbox-x-docker`](https://github.com/dgcosenza/dosbox-x-docker)
 
 ## Overview
 
@@ -91,7 +91,7 @@ docker run -d --name dosbox-x --restart unless-stopped \
 
 ## Compose Example
 
-See [`docker-compose.example.yml`](https://github.com/dgcosenza/dosbox-x-x-docker/blob/main/docker-compose.example.yml):
+See [`docker-compose.example.yml`](https://github.com/dgcosenza/dosbox-x-docker/blob/main/docker-compose.example.yml):
 
 ```yaml
 services:
@@ -156,7 +156,7 @@ Probes `https://127.0.0.1:3001/` and verifies TLS + NGINX + noVNC readiness (`20
 
 ```bash
 cosign verify \
-  --certificate-identity-regexp="^https://github\.com/dgcosenza/dosbox-x-x-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
+  --certificate-identity-regexp="^https://github\.com/dgcosenza/dosbox-x-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/dosbox-x:latest
 
@@ -169,7 +169,7 @@ gh attestation verify oci://ghcr.io/dgcosenza/dosbox-x:latest --owner dgcosenza
 
 - **0 fixable vulnerabilities of any severity:** Hard-gated in CI by **Trivy** (`UNKNOWN`–`CRITICAL`, `--ignore-unfixed`, exit 1) and **Grype** on the Syft SPDX SBOM (`--only-fixed --fail-on negligible`) on both `amd64` and `arm64`.
 - **Hardened runtime:** Runs under `tini` PID 1 with least-privilege capabilities and `no-new-privileges:true`.
-- Report issues via [`SECURITY.md`](https://github.com/dgcosenza/dosbox-x-x-docker/blob/main/SECURITY.md).
+- Report issues via [`SECURITY.md`](https://github.com/dgcosenza/dosbox-x-docker/blob/main/SECURITY.md).
 
 ## Build Locally
 
@@ -180,7 +180,7 @@ docker buildx build --platform linux/amd64 --load -t dgcosenza/dosbox-x:local .
 
 ## Update Policy
 
-[`.github/workflows/daily.yml`](https://github.com/dgcosenza/dosbox-x-x-docker/blob/main/.github/workflows/daily.yml) runs daily at **05:56 UTC** with `--no-cache`: refreshes the `debian:13.8-slim` digest and OS security patches, runs smoke + Dive + Trivy + Grype gates on `amd64` and `arm64`, publishes identical Cosign-signed SLSA L3 digests to Docker Hub, GHCR, and GitLab Container Registry, creates a signed GitHub Release, syncs docs & Docker Hub overview, and manages a single `ci-failure` issue.
+[`.github/workflows/daily.yml`](https://github.com/dgcosenza/dosbox-x-docker/blob/main/.github/workflows/daily.yml) runs daily at **05:56 UTC** with `--no-cache`: refreshes the `debian:13.8-slim` digest and OS security patches, runs smoke + Dive + Trivy + Grype gates on `amd64` and `arm64`, publishes identical Cosign-signed SLSA L3 digests to Docker Hub, GHCR, and GitLab Container Registry, creates a signed GitHub Release, syncs docs & Docker Hub overview, and manages a single `ci-failure` issue.
 
 ## Design Decisions
 
@@ -189,7 +189,7 @@ docker buildx build --platform linux/amd64 --load -t dgcosenza/dosbox-x:local .
 
 ## License
 
-Packaging, scripts, workflows, and documentation (`packaging: MIT`, `upstream: GPL-2.0-or-later`) are licensed under the [MIT License](https://github.com/dgcosenza/dosbox-x-x-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**. Third-party upstream notices: [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/dosbox-x-x-docker/blob/main/THIRD-PARTY-NOTICES.md).
+Packaging, scripts, workflows, and documentation (`packaging: MIT`, `upstream: GPL-2.0-or-later`) are licensed under the [MIT License](https://github.com/dgcosenza/dosbox-x-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**. Third-party upstream notices: [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/dosbox-x-docker/blob/main/THIRD-PARTY-NOTICES.md).
 
 ## Credits
 
