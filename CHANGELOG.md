@@ -6,6 +6,17 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 <!-- changelog:auto -->
 
+## [2026.12.01] — 2026-12-18
+
+### Automated Daily Build
+- Verified components: DOSBox-X `2026.12.01`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
+- CVEs resolved since previous scan: `CVE-2026-137717`.
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/dosbox-x@sha256:1da0d449f5b0def0b004f75860e8cc071681b370e1d17fbc8d98a63e182fd6ee` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [2026.12.01] — 2026-12-17
 
 ### Automated Daily Build
