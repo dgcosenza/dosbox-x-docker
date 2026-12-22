@@ -51,10 +51,10 @@ A hardened multi-arch **DOSBox-X** browser-accessible Web Desktop container buil
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 268.8 MB, arm64: 722.9 MB` |
-| Last verified build (UTC) | `2026-12-21` |
-| Published multi-arch digest | `dgcosenza/dosbox-x@sha256:36254324855e4002735d0f0a1183f8719703afc5836c0f5e3097c12877fdd443` |
-| GHCR mirror | `ghcr.io/dgcosenza/dosbox-x@sha256:36254324855e4002735d0f0a1183f8719703afc5836c0f5e3097c12877fdd443` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/dosbox-x@sha256:36254324855e4002735d0f0a1183f8719703afc5836c0f5e3097c12877fdd443` |
+| Last verified build (UTC) | `2026-12-22` |
+| Published multi-arch digest | `dgcosenza/dosbox-x@sha256:c0fa3adc8fb956b05d8730bd9b9b76078cc76bd12e9e93cdac70354a7daff63e` |
+| GHCR mirror | `ghcr.io/dgcosenza/dosbox-x@sha256:c0fa3adc8fb956b05d8730bd9b9b76078cc76bd12e9e93cdac70354a7daff63e` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/dosbox-x@sha256:c0fa3adc8fb956b05d8730bd9b9b76078cc76bd12e9e93cdac70354a7daff63e` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (54 upstream-unfixed) |
 <!-- versions:end -->
