@@ -12,9 +12,8 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 - Verified components: DOSBox-X `2026.12.01`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
 - Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
-- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (54 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/dosbox-x@sha256:c0fa3adc8fb956b05d8730bd9b9b76078cc76bd12e9e93cdac70354a7daff63e` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (56 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/dosbox-x@sha256:7592bb827232f34413ad34dfe3c0ff02c133ae1bea7201cd1798d59550b18de1` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ---
 
 ## [2026.12.01] — 2026-12-21
